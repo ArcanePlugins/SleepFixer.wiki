@@ -16,3 +16,6 @@
 * `settings.yml`
   * [Guide](https://github.com/lokka30/SleepFixer/wiki/Settings)
   * [Latest](https://github.com/lokka30/SleepFixer/blob/master/src/main/resources/settings.yml)
+
+# Other Links
+* [Credits](https://github.com/lokka30/SleepFixer/wiki/Credits)
