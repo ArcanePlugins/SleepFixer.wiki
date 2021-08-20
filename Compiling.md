@@ -1,0 +1,1 @@
+Run `mvn clean package`, wait until it's done and then check the `/target/` directory :)
