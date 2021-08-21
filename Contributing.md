@@ -6,7 +6,7 @@
     </tr>
     <tr>
         <th>SleepFixer v2.0.0</th>
-        <th>🔴 0%</th>
+        <th>🟢 100%</th>
     </tr>
 </table>
 
