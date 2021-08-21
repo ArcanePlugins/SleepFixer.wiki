@@ -25,4 +25,4 @@
 # Ownership of Code
 * Any contributions must fall under the same license described in `LICENSE.md`.
 * You are expected to own or clearly credit the code you have contributed.
-  * Check the license of copied code beforehand.
+* If you are copying code, check the license of copied code beforehand **and** request permission from the code's author.
