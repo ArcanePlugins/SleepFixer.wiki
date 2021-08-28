@@ -14,10 +14,10 @@
 
 # Musts:
 * **Before** working on a PR, please contact the development team to make sure it is worthy of your time. If an issue on the issue tracker has the label `contributions welcome` then it is likely we will give you the 👍🏻.
+* **Do not use automatic code cleanup on your IDE.** For example, `Reformat Code` and `Rearrange Code` on IntelliJ do this, it messes with my manual intentional arrangement of code and comments.
 * Please use curly brackets, *especially* if it is an 'if abc else xyz' statement. The only exception is for small 'if' statements, such as `if(enabled) runMethod();`.
 * Include javadocs and comments to your code wherever possible, unless it is obviously self-explanatory (e.g. 'changeWoolColor(Block)`)
 * Please do not commit any personal IDE settings change unless you feel they are a significant improvement. If you find your IDE is adding its own files then consider adding them to `.gitignore`.
-* Do not use automatic code re-arranging from your IDE. We've purposely laid out methods and variables in certain areas, and functions such as IntelliJ's 'relocate code' mess with it.
 * Use American English (`en-us`) as the language in all of your contributions.
 
 # Ownership of Code:
