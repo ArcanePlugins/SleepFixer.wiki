@@ -87,7 +87,7 @@ Please [PM lokka30 on SpigotMC.org](https://www.spigotmc.org/conversations/add?t
         <td><a href="https://www.spigotmc.org/wiki/spigot-installation/">CraftBukkit</a></td>
         <td>🟢 Yes</td>
         <td>🟢 Yes</td>
-        <td>It works perfectly fine, but you really should use Paper or Spigot instead.</td>
+        <td>Does not support Hex color codes. Switch to Paper.</td>
     </tr>
 </table>
 
