@@ -5,7 +5,7 @@
         <th width="50%">Completion</th>
     </tr>
     <tr>
-        <th>SleepFixer v2.0.0</th>
+        <th>SleepFixer v2.0.1</th>
         <th>🟢 100%</th>
     </tr>
 </table>
@@ -15,6 +15,9 @@
 # Minecraft versions
 
 ## Which versions are compatible & supported?
+
+We always recommend using the latest version of Minecraft.
+
 <table>
     <tr>
         <th width="15%">MC Version</th>
@@ -24,11 +27,18 @@
         <th>Other Info</th>
     </tr>
     <tr>
+        <td>MC 1.18</td>
+        <td>❓ Likely</td>
+        <td>🟢 Yes</td>
+        <td>Java 17</td>
+        <td></td>
+    </tr>
+    <tr>
         <td>MC 1.17</td>
         <td>🟢 Yes</td>
         <td>🟢 Yes</td>
         <td>Java 16</td>
-        <td>Recommended MC version</td>
+        <td></td>
     </tr>
     <tr>
         <td>MC 1.7 to 1.16</td>
@@ -72,6 +82,12 @@ Please [PM lokka30 on SpigotMC.org](https://www.spigotmc.org/conversations/add?t
         <td></td>
     </tr>
     <tr>
+        <td><a href="https://airplane.gg/">Airplane</a></td>
+        <td>🟢 Yes</td>
+        <td>🟢 Yes</td>
+        <td></td>
+    </tr>
+    <tr>
         <td><a href="https://github.com/Tuinity/Tuinity">Tuinity</a></td>
         <td>🟢 Yes</td>
         <td>🟢 Yes</td>
@@ -98,3 +114,7 @@ Remember to regularly install the latest updates for your server software.
 * SleepFixer uses methods from the Bukkit API.
   * Any server software like SpigotMC, PaperMC and CraftBukkit (and those derived from it) use the Bukkit API - so it should work.
   * Any server like SpongePowered which does *not* use the Bukkit API will not work.
+
+# Java Versions
+
+We highly recommend using the latest LTS release for Java (Java 17). However, SleepFixer works on Java 8 and newer.
