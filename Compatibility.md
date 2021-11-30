@@ -28,10 +28,10 @@ We always recommend using the latest version of Minecraft.
     </tr>
     <tr>
         <td>MC 1.18</td>
-        <td>❓ Likely</td>
+        <td>⚫ Untested</td>
         <td>🟢 Yes</td>
         <td>Java 17</td>
-        <td></td>
+        <td>Highly likely to work perfectly.</td>
     </tr>
     <tr>
         <td>MC 1.17</td>
