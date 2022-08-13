@@ -5,7 +5,7 @@
         <th width="50%">Completion</th>
     </tr>
     <tr>
-        <th>SleepFixer v2.0.1</th>
+        <th>SleepFixer v2.0.2</th>
         <th>🟢 100%</th>
     </tr>
 </table>
