@@ -36,14 +36,14 @@ We always recommend using the latest version of Minecraft.
     <tr>
         <td>MC 1.17</td>
         <td>🟢 Yes</td>
-        <td>🟢 Yes</td>
+        <td>🔴 No</td>
         <td>Java 16</td>
         <td>N/A</td>
     </tr>
     <tr>
         <td>MC 1.7 to 1.16</td>
         <td>🟢 Yes</td>
-        <td>🟢 Yes</td>
+        <td>🔴 No</td>
         <td>Java 8</td>
         <td>N/A</td>
     </tr>
@@ -84,26 +84,26 @@ Please [PM lokka30 on SpigotMC.org](https://www.spigotmc.org/conversations/add?t
     <tr>
         <td><a href="https://airplane.gg/">Airplane</a></td>
         <td>🟢 Yes</td>
-        <td>🟢 Yes</td>
+        <td>🔴 No</td>
         <td></td>
     </tr>
     <tr>
         <td><a href="https://github.com/Tuinity/Tuinity">Tuinity</a></td>
         <td>🟢 Yes</td>
-        <td>🟢 Yes</td>
+        <td>🔴 No</td>
         <td></td>
     </tr>
     <tr>
         <td><a href="https://purpur.pl3x.net/">Purpur</a></td>
         <td>🟢 Yes</td>
-        <td>🟢 Yes</td>
+        <td>🔴 No</td>
         <td></td>
     </tr>
     <tr>
         <td><a href="https://www.spigotmc.org/wiki/spigot-installation/">CraftBukkit</a></td>
         <td>🟢 Yes</td>
-        <td>🟢 Yes</td>
-        <td>Does not support Hex color codes. Switch to Paper.</td>
+        <td>🔴 No</td>
+        <td>Switch to Paper or Spigot. No reason to run CB.</td>
     </tr>
 </table>
 
