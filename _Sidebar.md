@@ -1,7 +1,7 @@
 # Quick Links
 * [Wiki Home](https://github.com/lokka30/SleepFixer/wiki)
 * [About and Download](https://www.spigotmc.org/resources/sleepfixer.76746/)
-* [Discord Server](https://www.discord.io/arcaneplugins)
+* [Discord Server](https://discord.gg/arcaneplugins-752310043214479462)
 
 # For Server Owners
 * [Compatibility](https://github.com/lokka30/SleepFixer/wiki/Compatibility)
